@@ -22,7 +22,7 @@ You can read the notebooks here on GitHub. To change the code and run it, see [H
 
 A neuron is like a leaky bucket. Input fills it up and a leak drains it. When it reaches a certain level, it **fires** and starts again.
 
-Don't worry if the next two bits look strange. The first notebook explains every symbol.
+Don't worry if the next two bits look strange. The notebooks explain every symbol as you go.
 
 $$\tau \frac{dV}{dt} = (E_L - V) + R \cdot I$$
 
@@ -33,7 +33,7 @@ push = el - v + r * i          # leak + input
 v = v + dt / tau * push        # move a small step
 
 if v >= vth:                   # reached the threshold?
-    v = vr                     # count a spike, then reset
+    v = vr                     # fire: drop to the reset voltage
 ```
 
 ## Part I: building the neuron
@@ -71,7 +71,7 @@ if v >= vth:                   # reached the threshold?
 
 [![Download the video](video/preview.png)](https://github.com/s0wrabh/lif_spike_python/raw/main/video/how_a_neuron_fires.mp4)
 
-**[Download the video (MP4, 22 MB)](https://github.com/s0wrabh/lif_spike_python/raw/main/video/how_a_neuron_fires.mp4)**, then play it on your computer. (If it opens in your browser instead, right-click it and choose *Save video as*.) It's about 8 minutes long, with narration, and assumes no background.
+**[Download the video (MP4, 23 MB)](https://github.com/s0wrabh/lif_spike_python/raw/main/video/how_a_neuron_fires.mp4)**, then play it on your computer. (If it opens in your browser instead, right-click it and choose *Save video as*.) It's about 8 and a half minutes long, with narration, and assumes no background.
 
 - **First half:** how a neuron fires, from a leaky bucket to 500 spiking neurons
 - **Second half:** the coding tools used in the notebooks, from loops and graphs to functions and classes
@@ -90,14 +90,16 @@ Each notebook runs on its own, so you can upload any of them. Always run the set
 
 1. Install [Python 3](https://www.python.org/downloads/).
 2. Download and unzip this repo, then open a terminal in that folder.
-3. Type these two lines, one at a time:
+3. Type these four lines, one at a time:
 
 ```
+python -m venv .venv
+.venv\Scripts\activate
 python -m pip install -r requirements.txt
 python -m notebook
 ```
 
-On a Mac or Linux, you may need to type `python3` instead of `python`.
+On a Mac or Linux, use `python3 -m venv .venv` for the first line and `source .venv/bin/activate` for the second. A page opens in your browser after the last line. Click `00_start_here.ipynb`.
 
 ## Found a mistake?
 
