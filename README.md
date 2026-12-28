@@ -69,9 +69,9 @@ if v >= vth:                   # reached the threshold?
 
 ## The video
 
-[![Download the video](video/preview.png)](https://github.com/s0wrabh/lif_spike_python/raw/main/video/how_a_neuron_fires.mp4)
+[![Download the video](video/preview.png)](https://github.com/s0wrabh/lif_python/raw/main/video/how_a_neuron_fires.mp4)
 
-**[Download the video (MP4, 23 MB)](https://github.com/s0wrabh/lif_spike_python/raw/main/video/how_a_neuron_fires.mp4)**, then play it on your computer. (If it opens in your browser instead, right-click it and choose *Save video as*.) It's about 8 and a half minutes long, with narration, and assumes no background.
+**[Download the video (MP4, 23 MB)](https://github.com/s0wrabh/lif_python/raw/main/video/how_a_neuron_fires.mp4)**, then play it on your computer. (If it opens in your browser instead, right-click it and choose *Save video as*.) It's about 8 and a half minutes long, with narration, and assumes no background.
 
 - **First half:** how a neuron fires, from a leaky bucket to 500 spiking neurons
 - **Second half:** the coding tools used in the notebooks, from loops and graphs to functions and classes
@@ -103,7 +103,7 @@ On a Mac or Linux, use `python3 -m venv .venv` for the first line and `source .v
 
 ## Found a mistake?
 
-I'm still learning, so there may be some. Please open an [issue](https://github.com/s0wrabh/lif_spike_python/issues) and tell me.
+I'm still learning, so there may be some. Please open an [issue](https://github.com/s0wrabh/lif_python/issues) and tell me.
 
 ## Credits
 
