@@ -5,7 +5,7 @@
 A beginner-friendly set of notebooks that builds a **leaky integrate-and-fire (LIF) neuron** from scratch, one small step at a time. Every step explains the idea, the maths and the code.
 
 **You need:** a little Python (variables, `print` and a `for` loop).
-**You don't need:** any neuroscience, or more than school maths.
+**You don't need:** any neuroscience. The maths is explained in plain words, and the harder bits are marked **optional**.
 
 ## Start here
 
@@ -17,7 +17,9 @@ A beginner-friendly set of notebooks that builds a **leaky integrate-and-fire (L
 
 A neuron is like a leaky bucket. Input fills it up, a leak drains it, and when it reaches a threshold it **fires** and starts again.
 
-$$\tau \frac{dV}{dt} = (E_L - V) + R\,I$$
+$$\tau \frac{dV}{dt} = (E_L - V) + R \cdot I$$
+
+In words: **how fast the voltage changes = the leak + the input.** The first notebook explains every symbol.
 
 In code:
 
@@ -60,11 +62,14 @@ if v >= vth:                   # reached threshold?
 | 6 | [Tidy up with functions](part2/06_functions.ipynb) |
 | 7 | [Bundle it into a class](part2/07_classes.ipynb) |
 
-## Watch the whole idea
+## The video
 
-[![Watch the video](video/preview.png)](video/how_a_neuron_fires.mp4)
+[![Download the video](video/preview.png)](https://github.com/s0wrabh/lif_spike_python/raw/main/video/how_a_neuron_fires.mp4)
 
-About 4 minutes, with narration. It assumes no background at all. If it doesn't play in your browser, download [the file](video/how_a_neuron_fires.mp4).
+**[Download the video (MP4)](https://github.com/s0wrabh/lif_spike_python/raw/main/video/how_a_neuron_fires.mp4)**, then play it on your computer. It's about 8 minutes, with narration, and assumes no background.
+
+- **First half:** how a neuron fires, from a leaky bucket to 500 spiking neurons
+- **Second half:** the coding tools used in the notebooks, from loops and graphs to functions and classes
 
 ## Run it yourself
 
@@ -73,7 +78,7 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
-Or upload any notebook to [Google Colab](https://colab.research.google.com). Each one runs on its own.
+Or upload any notebook to [Google Colab](https://colab.research.google.com). Each one runs on its own. Run the cells from top to bottom, starting with the setup cell.
 
 ## Credits
 
