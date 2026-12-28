@@ -66,7 +66,7 @@ if v >= vth:                   # reached threshold?
 
 [![Download the video](video/preview.png)](https://github.com/s0wrabh/lif_spike_python/raw/main/video/how_a_neuron_fires.mp4)
 
-**[Download the video (MP4)](https://github.com/s0wrabh/lif_spike_python/raw/main/video/how_a_neuron_fires.mp4)**, then play it on your computer. It's about 8 minutes, with narration, and assumes no background.
+**[Download the video (MP4)](https://github.com/s0wrabh/lif_spike_python/raw/main/video/how_a_neuron_fires.mp4)**, then play it on your computer. (If it opens in your browser instead, right-click it and choose *Save video as*.) It's about 7 and a half minutes, with narration, and assumes no background.
 
 - **First half:** how a neuron fires, from a leaky bucket to 500 spiking neurons
 - **Second half:** the coding tools used in the notebooks, from loops and graphs to functions and classes
